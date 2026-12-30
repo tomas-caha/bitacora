@@ -1,6 +1,128 @@
 {
-  "segundos": {},
+  "segundos": {
+    "2026-12-30": 3763.5750000001117
+  },
   "notas": {},
-  "errores": [],
+  "errores": [
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 2,
+      "mensaje": "character literal may only contain one codepoint",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 2,
+      "mensaje": "Syntax Error: character literal may only contain one codepoint",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 2,
+      "mensaje": "Syntax Error: Literal must be one character long",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 2,
+      "mensaje": "expected str, found char",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 5,
+      "mensaje": "binary assignment operation `+=` cannot be applied to type `std::ops::Range<{integer}>`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 6,
+      "mensaje": "cannot multiply `std::ops::Range<{integer}>` by `{integer}`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 8,
+      "mensaje": "`std::ops::Range<{integer}>` doesn't implement `std::fmt::Display`\nthe trait `std::fmt::Display` is not implemented for `std::ops::Range<{integer}>`\nin format strings you may be able to use `{:?}` (or `{:#?}` for pretty-print) instead",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 4,
+      "mensaje": "expected one of `:`, `;`, `=`, `@`, or `|`, found `<=`\nexpected one of `:`, `;`, `=`, `@`, or `|`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 6,
+      "mensaje": "Syntax Error: expected SEMICOLON",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 4,
+      "mensaje": "Syntax Error: expected type",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 4,
+      "mensaje": "Syntax Error: expected R_ANGLE",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 4,
+      "mensaje": "Syntax Error: expected `::`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 6,
+      "mensaje": "expected `{`, found `then`\nexpected `{`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 6,
+      "mensaje": "Syntax Error: expected a block",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 6,
+      "mensaje": "cannot find value `horasSemanales` in this scope\nnot found in this scope",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 6,
+      "mensaje": "can't compare `{integer}` with `std::ops::Range<{integer}>`\nthe trait `PartialOrd<std::ops::Range<{integer}>>` is not implemented for `{integer}`\nthe following other types implement trait `PartialOrd<Rhs>`:\n  f128\n  f16\n  f32\n  f64\n  i128\n  i16\n  i32\n  i64\nand 8 others",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 8,
+      "mensaje": "invalid format string: expected `}`, found `*`\nif you intended to print `{`, you can escape it using `{{`",
+      "resuelto": true
+    }
+  ],
   "hechos": []
 }
