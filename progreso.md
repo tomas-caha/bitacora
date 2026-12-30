@@ -1,6 +1,6 @@
 # Progreso
 
-Últimos 7 días: 63 min
+Últimos 7 días: 197 min
 
 | Día | Minutos | Nota |
 |---|---|---|
@@ -10,28 +10,44 @@
 | 2026-12-27 | 0 |  |
 | 2026-12-28 | 0 |  |
 | 2026-12-29 | 0 |  |
-| 2026-12-30 | 63 |  |
+| 2026-12-30 | 197 |  |
 
 ## Ejercicios hechos
 
-Ninguno todavía
+- rust/src/bin/s01d01.rs
+- rust/src/bin/s01d02.rs
+- rust/src/bin/s01d03.rs
+- rust/src/bin/s01d04.rs
 
 ## Errores (últimos 30)
 
-- [x] 2026-12-30 `rust/src/main.rs` línea 2: character literal may only contain one codepoint
-- [x] 2026-12-30 `rust/src/main.rs` línea 2: Syntax Error: character literal may only contain one codepoint
-- [x] 2026-12-30 `rust/src/main.rs` línea 2: Syntax Error: Literal must be one character long
-- [x] 2026-12-30 `rust/src/main.rs` línea 2: expected str, found char
-- [x] 2026-12-30 `rust/src/main.rs` línea 5: binary assignment operation `+=` cannot be applied to type `std::ops::Range<{integer}>`
-- [x] 2026-12-30 `rust/src/main.rs` línea 6: cannot multiply `std::ops::Range<{integer}>` by `{integer}`
-- [x] 2026-12-30 `rust/src/main.rs` línea 8: `std::ops::Range<{integer}>` doesn't implement `std::fmt::Display` the trait `std::fmt::Display` is not implemented for `std::ops::Range<{integer}>` in format strings you may be able to use `{:?}` (or `{:#?}` for pretty-print) instead
-- [x] 2026-12-30 `rust/src/main.rs` línea 4: expected one of `:`, `;`, `=`, `@`, or `|`, found `<=` expected one of `:`, `;`, `=`, `@`, or `|`
-- [x] 2026-12-30 `rust/src/main.rs` línea 6: Syntax Error: expected SEMICOLON
-- [x] 2026-12-30 `rust/src/main.rs` línea 4: Syntax Error: expected type
-- [x] 2026-12-30 `rust/src/main.rs` línea 4: Syntax Error: expected R_ANGLE
-- [x] 2026-12-30 `rust/src/main.rs` línea 4: Syntax Error: expected `::`
-- [x] 2026-12-30 `rust/src/main.rs` línea 6: expected `{`, found `then` expected `{`
-- [x] 2026-12-30 `rust/src/main.rs` línea 6: Syntax Error: expected a block
-- [x] 2026-12-30 `rust/src/main.rs` línea 6: cannot find value `horasSemanales` in this scope not found in this scope
-- [x] 2026-12-30 `rust/src/main.rs` línea 6: can't compare `{integer}` with `std::ops::Range<{integer}>` the trait `PartialOrd<std::ops::Range<{integer}>>` is not implemented for `{integer}` the following other types implement trait `PartialOrd<Rhs>`:   f128   f16   f32   f64   i128   i16   i32   i64 and 8 others
-- [x] 2026-12-30 `rust/src/main.rs` línea 8: invalid format string: expected `}`, found `*` if you intended to print `{`, you can escape it using `{{`
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: expected one of `!`, `)`, `,`, `.`, `::`, `?`, `{`, or an operator, found keyword `mod` expected one of 8 possible tokens
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: Syntax Error: expected COMMA
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: Syntax Error: expected expression
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: Syntax Error: expected R_PAREN
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: Syntax Error: expected a block
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: Syntax Error: expected SEMICOLON
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 10: Syntax Error: expected expression, item or let statement
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: expected bool, found (i32,)
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 14: Syntax Error: expected a name
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 14: Syntax Error: expected `;` or `{`
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 14: expected identifier, found `<eof>` expected identifier
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: expected bool, found ()
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: mismatched types expected `bool`, found `()`
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: used binding `numero` isn't initialized `numero` used here but it isn't initialized
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 7: cannot find function `read` in this scope not found in this scope
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 8: used binding `numero` isn't initialized `numero` used here but it isn't initialized
+- [x] 2026-12-30 `rust/src/bin/s01d03.rs` línea 13: cannot assign twice to immutable variable `numero` cannot assign twice to immutable variable
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: missing `in` in `for` loop
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: expected `{`, found `100` expected `{`
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: Syntax Error: expected IN_KW
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: Syntax Error: expected a block
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: Syntax Error: expected SEMICOLON
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: expected (), found i32
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: cannot find value `to` in this scope not found in this scope
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: `{integer}` is not an iterator the trait `Iterator` is not implemented for `{integer}` if you want to iterate between `start` until a value `end`, use the exclusive range syntax `start..end` or the inclusive range syntax `start..=end` required for `{integer}` to implement `IntoIterator`
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: missing `in` in `for` loop
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: missing expression to iterate on in `for` loop
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 8: Syntax Error: expected IN_KW
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 10: Syntax Error: expected a block
+- [x] 2026-12-30 `rust/src/bin/s01d04.rs` línea 10: used binding `suma` is possibly-uninitialized `suma` used here but it is possibly-uninitialized

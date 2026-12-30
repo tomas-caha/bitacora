@@ -1,6 +1,6 @@
 {
   "segundos": {
-    "2026-12-30": 3763.5750000001117
+    "2026-12-30": 11813.083000001006
   },
   "notas": {},
   "errores": [
@@ -122,7 +122,348 @@
       "linea": 8,
       "mensaje": "invalid format string: expected `}`, found `*`\nif you intended to print `{`, you can escape it using `{{`",
       "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 15,
+      "mensaje": "cannot assign twice to immutable variable `dia_actual`\ncannot assign twice to immutable variable",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 13,
+      "mensaje": "Syntax Error: expected COMMA",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 13,
+      "mensaje": "Syntax Error: expected expression",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 13,
+      "mensaje": "Syntax Error: expected R_PAREN",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 13,
+      "mensaje": "Syntax Error: expected SEMICOLON",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 13,
+      "mensaje": "expected i32, found (i32,)",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 3,
+      "mensaje": "Syntax Error: expected SEMICOLON",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 3,
+      "mensaje": "Syntax Error: expected expression",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 4,
+      "mensaje": "Syntax Error: `let` expressions are not supported here",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/main.rs",
+      "linea": 8,
+      "mensaje": "expected bool, found i32",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d02.rs",
+      "linea": 9,
+      "mensaje": "format argument must be a string literal",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d02.rs",
+      "linea": 8,
+      "mensaje": "mismatched types\nexpected `f64`, found integer",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d02.rs",
+      "linea": 8,
+      "mensaje": "expected f64, found i32",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d02.rs",
+      "linea": 8,
+      "mensaje": "cannot multiply `{float}` by `{integer}`\nthe trait `Mul<{integer}>` is not implemented for `{float}`\nthe following other types implement trait `Mul<Rhs>`:\n  `&f128` implements `Mul<f128>`\n  `&f128` implements `Mul`\n  `&f16` implements `Mul<f16>`\n  `&f16` implements `Mul`\n  `&f32` implements `Mul<f32>`\n  `&f32` implements `Mul`\n  `&f64` implements `Mul<f64>`\n  `&f64` implements `Mul`\nand 57 others",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d02.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected SEMICOLON",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d02.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected expression, item or let statement",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d02.rs",
+      "linea": 8,
+      "mensaje": "cannot divide `{float}` by `{integer}`\nthe trait `Div<{integer}>` is not implemented for `{float}`\nthe following other types implement trait `Div<Rhs>`:\n  `&f128` implements `Div<f128>`\n  `&f128` implements `Div`\n  `&f16` implements `Div<f16>`\n  `&f16` implements `Div`\n  `&f32` implements `Div<f32>`\n  `&f32` implements `Div`\n  `&f64` implements `Div<f64>`\n  `&f64` implements `Div`\nand 62 others",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d02.rs",
+      "linea": 8,
+      "mensaje": "cannot add an integer to a float\nthe trait `Add<{integer}>` is not implemented for `{float}`\nthe following other types implement trait `Add<Rhs>`:\n  `&f128` implements `Add<f128>`\n  `&f128` implements `Add`\n  `&f16` implements `Add<f16>`\n  `&f16` implements `Add`\n  `&f32` implements `Add<f32>`\n  `&f32` implements `Add`\n  `&f64` implements `Add<f64>`\n  `&f64` implements `Add`\nand 56 others",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "expected one of `!`, `)`, `,`, `.`, `::`, `?`, `{`, or an operator, found keyword `mod`\nexpected one of 8 possible tokens",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected COMMA",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected expression",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected R_PAREN",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected a block",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected SEMICOLON",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 10,
+      "mensaje": "Syntax Error: expected expression, item or let statement",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "expected bool, found (i32,)",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 14,
+      "mensaje": "Syntax Error: expected a name",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 14,
+      "mensaje": "Syntax Error: expected `;` or `{`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 14,
+      "mensaje": "expected identifier, found `<eof>`\nexpected identifier",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "expected bool, found ()",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "mismatched types\nexpected `bool`, found `()`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "used binding `numero` isn't initialized\n`numero` used here but it isn't initialized",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 7,
+      "mensaje": "cannot find function `read` in this scope\nnot found in this scope",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 8,
+      "mensaje": "used binding `numero` isn't initialized\n`numero` used here but it isn't initialized",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d03.rs",
+      "linea": 13,
+      "mensaje": "cannot assign twice to immutable variable `numero`\ncannot assign twice to immutable variable",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "missing `in` in `for` loop",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "expected `{`, found `100`\nexpected `{`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected IN_KW",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected a block",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected SEMICOLON",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "expected (), found i32",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "cannot find value `to` in this scope\nnot found in this scope",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "`{integer}` is not an iterator\nthe trait `Iterator` is not implemented for `{integer}`\nif you want to iterate between `start` until a value `end`, use the exclusive range syntax `start..end` or the inclusive range syntax `start..=end`\nrequired for `{integer}` to implement `IntoIterator`",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "missing `in` in `for` loop",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "missing expression to iterate on in `for` loop",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 8,
+      "mensaje": "Syntax Error: expected IN_KW",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 10,
+      "mensaje": "Syntax Error: expected a block",
+      "resuelto": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "archivo": "rust/src/bin/s01d04.rs",
+      "linea": 10,
+      "mensaje": "used binding `suma` is possibly-uninitialized\n`suma` used here but it is possibly-uninitialized",
+      "resuelto": true
     }
   ],
-  "hechos": []
+  "hechos": [
+    "rust/src/bin/s01d01.rs",
+    "rust/src/bin/s01d02.rs",
+    "rust/src/bin/s01d03.rs",
+    "rust/src/bin/s01d04.rs"
+  ]
 }

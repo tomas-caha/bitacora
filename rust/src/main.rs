@@ -1,11 +1,6 @@
 fn main() {
     let nombre= "Tomás";
-    let horas_semanales = 97;
-    let mut horas = 0;
-    let minutos:i32;
-    if horas <= horas_semanales {
-        horas += 1;
-    }
-    minutos = horas * 60;
-    println!("Hola, {nombre}. Llevás {horas} horas y {minutos} minutos de Rust.");
+    let minutos = 60;
+    let horas = (minutos * 6) / 60;
+    println!("Hola, {nombre}. Hacés {minutos} minutos por día y {horas} horas por semana de Rust.");
 }

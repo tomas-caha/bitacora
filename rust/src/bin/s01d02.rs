@@ -3,4 +3,8 @@
 // Usá f64.
 // Listo cuando: muestra 77.
 
-fn main() {}
+fn main() {
+    let celsius = 25.0;
+    let fahrenheit: f64 = celsius * 9.0 / 5.0 + 32.0;
+    println!("{celsius} °C son {fahrenheit} °F");
+}
